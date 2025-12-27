@@ -1,0 +1,529 @@
+/* style.css - UPDATED WITH BACKGROUND IMAGE FOR HOME PAGE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* UPDATED HOME PAGE WITH BACKGROUND IMAGE */
+.home-body {
+    /* Eco-friendly nature background */
+    background-image: url('https://wallpaperaccess.com/full/1276372.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.login-body {
+    background-image: url('https://wallpapercave.com/wp/wp6689712.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+
+.dashboard-body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+/* Home Page Styles */
+.hero-header {
+    margin-bottom: 4rem;
+}
+
+.main-title {
+    font-size: 4rem;
+    color: white;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: rgba(255,255,255,0.95);
+    margin-bottom: 3rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.problem-statement h2 {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.problem-statement p {
+    font-size: 1.2rem;
+    color: rgba(255,255,255,0.98);
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    line-height: 1.8;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.feature-card {
+    background: rgba(255,255,255,0.95);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.feature-card h3 {
+    color: #2c5aa0;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.login-section {
+    margin-top: 3rem;
+}
+
+.login-btn {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 1.2rem 3rem;
+    font-size: 1.3rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(255,107,107,0.4);
+}
+
+.login-btn:hover {
+    background: #ff5252;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(255,107,107,0.5);
+}
+
+/* Login Page Styles */
+.login-container {
+    max-width: 500px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.login-form-wrapper {
+    background: transparent;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: none;
+    backdrop-filter: none;
+    border: none;
+}
+
+
+.logo h1 {
+    color: #fff;
+    margin-bottom: 0.5rem;
+    font-size: 2.5rem;
+}
+
+.logo p {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-weight: 500;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #e1e5e9;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #4facfe;
+}
+
+.demo-credentials {
+    background: #e8f5e8;
+    padding: 1rem;
+    border-radius: 10px;
+    margin: 1.5rem 0;
+    border-left: 4px solid #4caf50;
+}
+
+.demo-credentials code {
+    background: #4caf50;
+    color: white;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+}
+
+.submit-btn {
+    width: 100%;
+    background: green;
+    color: #fff;         
+    border: none;
+    padding: 1.2rem;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(79,172,254,0.4);
+}
+
+.back-link {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.back-link a {
+    color: #4facfe;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard Styles */
+.navbar {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-brand h2 {
+    color: #2c5aa0;
+    margin-bottom: 0;
+}
+
+.nav-brand span {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.user-info span {
+    margin-right: 1rem;
+    color: #4a5568;
+}
+
+.logout-btn {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: #ff5252;
+}
+
+.dashboard-main {
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.tabs-container {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.tabs-nav {
+    display: flex;
+    list-style: none;
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 1.2rem;
+    text-align: center;
+    color: rgba(255,255,255,0.9);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    border-right: 1px solid rgba(255,255,255,0.2);
+}
+
+.tab-btn:last-child {
+    border-right: none;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+.tab-content {
+    display: none;
+    padding: 3rem;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.tab-content h2 {
+    color: #2c5aa0;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+/* Lessons Grid */
+.lessons-grid,
+.projects-grid,
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.lesson-card,
+.project-card {
+    background: #f8fafc;
+    padding: 2rem;
+    border-radius: 15px;
+    border-left: 5px solid #4facfe;
+    transition: all 0.3s ease;
+}
+
+.lesson-card:hover,
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.lesson-card h3,
+.project-card h3 {
+    color: #2c5aa0;
+    margin-bottom: 1rem;
+}
+
+.start-lesson-btn,
+.admin-btn {
+    background: #4facfe;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.start-lesson-btn:hover,
+.admin-btn:hover {
+    background: #3d9afe;
+    transform: translateY(-2px);
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    margin: 1rem 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+/* Stats Grid */
+.stat-card {
+    text-align: center;
+    padding: 2rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 15px;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+/* Resources Styles */
+.resources-list {
+    max-width: 900px;
+}
+
+.resource-item {
+    background: linear-gradient(135deg, #f0f9f0, #e6f4ea);
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border-radius: 15px;
+    border-left: 6px solid #10b981;
+    box-shadow: 0 5px 15px rgba(16,185,129,0.1);
+    transition: all 0.3s ease;
+}
+
+.resource-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(16,185,129,0.2);
+}
+
+.resource-item h4 {
+    color: #065f46;
+    margin-bottom: 0.8rem;
+    font-size: 1.3rem;
+}
+
+.resource-item p {
+    color: #047857;
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+.view-book-btn {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    border: none;
+    padding: 0.9rem 2rem;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 15px rgba(16,185,129,0.3);
+}
+
+.view-book-btn:hover {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(16,185,129,0.4);
+    color: white;
+    text-decoration: none;
+}
+
+/* Admin */
+.admin-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.admin-card {
+    background: #f8fafc;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    border-left: 5px solid #ed8936;
+}
+
+.admin-card h3 {
+    color: #c05621;
+    margin-bottom: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2.5rem;
+    }
+    
+    .tabs-nav {
+        flex-direction: column;
+    }
+    
+    .tab-btn {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+    
+    .lessons-grid,
+    .projects-grid,
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .resources-list {
+        max-width: 100%;
+    }
+    
+    .home-body {
+        background-attachment: scroll; /* Better for mobile */
+    }
+}

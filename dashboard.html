@@ -1,0 +1,171 @@
+<!-- dashboard.html (UPDATED WITH WORKING LINKS) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - FEDF-PS50 Sustainable Living</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <nav class="navbar">
+        <div class="nav-brand">
+            <h2>Sustainable Living</h2>
+            <span></span>
+        </div>
+        <div class="user-info">
+            <span>Welcome, Sathwik!</span>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="dashboard-main">
+        <div class="tabs-container">
+            <ul class="tabs-nav">
+                <li class="tab-btn active" data-tab="lessons">Lessons</li>
+                <li class="tab-btn" data-tab="projects">Projects</li>
+                <li class="tab-btn" data-tab="progress">Progress</li>
+                <li class="tab-btn" data-tab="resources">Resources</li>
+                <li class="tab-btn" data-tab="admin">Admin</li>
+            </ul>
+
+            <!-- Lessons Tab -->
+            <div id="lessons" class="tab-content active">
+                <h2>Interactive Lessons</h2>
+                <div class="lessons-grid">
+                    <div class="lesson-card">
+                        <h3>Renewable Energy Basics</h3>
+                        <p>Learn about solar, wind, and hydroelectric power systems.</p>
+                        <button class="start-lesson-btn">Start Lesson</button>
+                    </div>
+                    <div class="lesson-card">
+                        <h3>Waste Reduction Strategies</h3>
+                        <p>Master the 5R's: Refuse, Reduce, Reuse, Repurpose, Recycle.</p>
+                        <button class="start-lesson-btn">Start Lesson</button>
+                    </div>
+                    <div class="lesson-card">
+                        <h3>Eco-Friendly Lifestyle</h3>
+                        <p>Daily habits for sustainable living and carbon footprint reduction.</p>
+                        <button class="start-lesson-btn">Start Lesson</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projects Tab -->
+            <div id="projects" class="tab-content">
+                <h2>Hands-on Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Solar Oven Project</h3>
+                        <p>Build a functional solar oven using recycled materials.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%"></div>
+                        </div>
+                        <span>60% Complete</span>
+                    </div>
+                    <div class="project-card">
+                        <h3>Compost System</h3>
+                        <p>Create your own backyard composting system.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 25%"></div>
+                        </div>
+                        <span>25% Complete</span>
+                    </div>
+                    <div class="project-card">
+                        <h3>Water Conservation</h3>
+                        <p>Design rainwater harvesting for your community.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <span>Not Started</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Tab -->
+            <div id="progress" class="tab-content">
+                <h2>Your Eco Progress</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Lessons Completed</h3>
+                        <div class="stat-number">2/5</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>CO2 Saved</h3>
+                        <div class="stat-number">15kg</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Projects Active</h3>
+                        <div class="stat-number">2</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Engagement Score</h3>
+                        <div class="stat-number">78%</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resources Tab - ALL WORKING LINKS ✅ -->
+            <div id="resources" class="tab-content">
+                <h2>Sustainability Resources</h2>
+                <div class="resources-list">
+                    <div class="resource-item">
+                        <h4>🌱 Zero Waste Chef Guide</h4>
+                        <p>Complete guide to zero waste cooking and sustainable food practices.</p>
+                        <a href="https://zerowastechef.com/" target="_blank" class="view-book-btn" data-title="Zero Waste Chef">🌐 View Guide</a>
+                    </div>
+                    <div class="resource-item">
+                        <h4>☀️ Solar Energy Handbook</h4>
+                        <p>Free comprehensive solar energy guide by NREL (National Renewable Energy Laboratory).</p>
+                        <a href="https://www.nrel.gov/docs/fy13osti/56290.pdf" target="_blank" class="view-book-btn" data-title="Solar Energy Handbook">📖 Read PDF</a>
+                    </div>
+                    <div class="resource-item">
+                        <h4>♻️ EPA Waste Reduction Manual</h4>
+                        <p>Official US EPA guide on sustainable materials management and waste reduction.</p>
+                        <a href="https://www.epa.gov/sites/default/files/2016-11/documents/wastemgmt_2ndscreen.pdf" target="_blank" class="view-book-btn" data-title="EPA Waste Manual">📖 Read PDF</a>
+                    </div>
+                    <div class="resource-item">
+                        <h4>🌍 UN Sustainable Development Goals</h4>
+                        <p>Official UN guide on 17 SDGs with focus on sustainability and climate action.</p>
+                        <a href="https://sdgs.un.org/goals" target="_blank" class="view-book-btn" data-title="UN SDGs">🌐 Explore Goals</a>
+                    </div>
+                    <div class="resource-item">
+                        <h4>🚰 Water Conservation Toolkit</h4>
+                        <p>Complete water conservation guide by EPA with practical tips and projects.</p>
+                        <a href="https://www.epa.gov/sites/default/files/2015-10/documents/2005_09_14_communities_resrc04_resrc04_watersaver.pdf" target="_blank" class="view-book-btn" data-title="Water Toolkit">📖 Read Guide</a>
+                    </div>
+                    <div class="resource-item">
+                        <h4>🌳 Permaculture Design Manual</h4>
+                        <p>Essential permaculture guide for sustainable land use and ecosystem design.</p>
+                        <a href="https://www.appropedia.org/images/7/73/Pdm_manual.pdf" target="_blank" class="view-book-btn" data-title="Permaculture Manual">📖 Read Manual</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Admin Tab -->
+            <div id="admin" class="tab-content">
+                <h2>Admin Panel</h2>
+                <div class="admin-actions">
+                    <div class="admin-card">
+                        <h3>Manage Content</h3>
+                        <p>Add/Update lessons and projects.</p>
+                        <button class="admin-btn">Edit Content</button>
+                    </div>
+                    <div class="admin-card">
+                        <h3>User Analytics</h3>
+                        <p>Track engagement and completion rates.</p>
+                        <button class="admin-btn">View Analytics</button>
+                    </div>
+                    <div class="admin-card">
+                        <h3>Update Resources</h3>
+                        <p>Manage sustainability resource library.</p>
+                        <button class="admin-btn">Manage Resources</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
